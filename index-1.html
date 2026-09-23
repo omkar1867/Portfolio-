@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omkar Raut - CSE Student, Developer and Student Ambassador portfolio">
+  <title>Omkar Raut | CSE Student & Developer</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      line-height:1.6;
+      color:#eaf2ff;
+      background:#07111f;
+    }
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1100px,92%);margin:auto}
+    header{
+      position:sticky;top:0;z-index:100;
+      background:rgba(7,17,31,.92);
+      backdrop-filter:blur(12px);
+      border-bottom:1px solid #1d3047;
+    }
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:1.35rem;font-weight:800;letter-spacing:1px}
+    .logo span{color:#55b7ff}
+    .nav-links{display:flex;gap:24px;list-style:none}
+    .nav-links a{color:#b8c7d9;font-size:.95rem}
+    .nav-links a:hover{color:#55b7ff}
+    .menu{display:none;background:none;border:0;color:white;font-size:1.7rem}
+    section{padding:85px 0}
+    .hero{min-height:calc(100vh - 70px);display:flex;align-items:center}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+    .eyebrow{color:#55b7ff;font-weight:700;margin-bottom:12px}
+    h1{font-size:clamp(2.6rem,7vw,5.2rem);line-height:1.05;margin-bottom:20px}
+    h1 span{color:#55b7ff}
+    .hero p{font-size:1.08rem;color:#aebed0;max-width:680px}
+    .buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 20px;border-radius:9px;font-weight:700;border:1px solid #2c4662}
+    .primary{background:#55b7ff;color:#06111e;border-color:#55b7ff}
+    .secondary{color:#eaf2ff}
+    .profile-card{
+      border:1px solid #24415e;border-radius:24px;padding:35px;
+      background:linear-gradient(145deg,#0c1c30,#0a1626);
+      text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.25)
+    }
+    .avatar{
+      width:170px;height:170px;border-radius:50%;margin:0 auto 22px;
+      display:grid;place-items:center;font-size:4rem;font-weight:800;
+      background:#102943;border:2px solid #55b7ff;color:#55b7ff
+    }
+    .profile-card p{color:#9eb1c6}
+    .section-title{font-size:2.1rem;margin-bottom:10px}
+    .section-subtitle{color:#91a5ba;margin-bottom:35px}
+    .about-grid,.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .card{
+      background:#0b192a;border:1px solid #1d344d;border-radius:16px;padding:26px
+    }
+    .card h3{margin-bottom:12px}
+    .card p{color:#aebed0}
+    .skills{display:flex;flex-wrap:wrap;gap:12px}
+    .skill{
+      padding:10px 14px;background:#10243a;border:1px solid #25435f;
+      border-radius:999px;color:#cfe3f7
+    }
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .project{transition:.2s}
+    .project:hover{transform:translateY(-4px);border-color:#55b7ff}
+    .project h3{font-size:1.25rem}
+    .project-link{display:inline-block;margin-top:16px;color:#55b7ff;font-weight:700}
+    .timeline{display:grid;gap:16px}
+    .timeline-item{border-left:3px solid #55b7ff;padding:0 0 0 20px}
+    .timeline-item h3{margin-bottom:4px}
+    .timeline-item p{color:#aebed0}
+    .contact-list{display:grid;gap:13px}
+    .contact-list a{color:#55b7ff;overflow-wrap:anywhere}
+    footer{border-top:1px solid #1d3047;padding:25px 0;text-align:center;color:#8296aa}
+    @media(max-width:760px){
+      .nav-links{display:none;position:absolute;top:70px;left:0;width:100%;
+        background:#07111f;padding:20px;flex-direction:column;border-bottom:1px solid #1d3047}
+      .nav-links.open{display:flex}
+      .menu{display:block}
+      .hero-grid,.about-grid,.contact-grid,.projects{grid-template-columns:1fr}
+      .hero{text-align:center}
+      .hero p{margin:auto}
+      .buttons{justify-content:center}
+      section{padding:65px 0}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">OMKAR<span>.</span></a>
+      <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+        <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+        <li><a href="#education" onclick="closeMenu()">Education</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">CSE STUDENT • DEVELOPER</div>
+        <h1>Hi, I'm <span>Omkar Raut</span>.</h1>
+        <p>
+          A second-year Computer Science Engineering student building practical
+          web and software projects while continuously learning new technologies.
+        </p>
+        <div class="buttons">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn secondary" href="https://linkedin.com/in/omkar-raut-28b823399" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="profile-card">
+        <div class="avatar">OR</div>
+        <h2>Omkar Raut</h2>
+        <p>CSE Student & Developer</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">A quick introduction.</p>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Who I Am</h3>
+          <p>
+            I'm a second-year CSE student interested in building useful digital
+            products, improving my development skills, and gaining practical
+            experience through projects and communities.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Community</h3>
+          <p>
+            I actively participate in student and developer communities and
+            look for opportunities to learn, collaborate and contribute.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Technologies and areas I'm working with.</p>
+      <div class="card">
+        <div class="skills">
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">C</span>
+          <span class="skill">Java</span>
+          <span class="skill">Git & GitHub</span>
+          <span class="skill">Responsive Web Design</span>
+          <span class="skill">Problem Solving</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">Selected projects and experiments.</p>
+      <div class="projects">
+        <article class="card project">
+          <h3>QR Contact Generator</h3>
+          <p>Create a digital contact card and generate a QR code that can be scanned and shared easily.</p>
+          <a class="project-link" href="https://qrcontactgeneratorpro.netlify.app/" target="_blank" rel="noopener">Open Project →</a>
+        </article>
+
+        <article class="card project">
+          <h3>PasswordBase</h3>
+          <p>A browser-based password manager concept focused on account management, search and local data storage.</p>
+          <a class="project-link" href="https://passwordbase.netlify.app/" target="_blank" rel="noopener">Open Project →</a>
+        </article>
+
+        <article class="card project">
+          <h3>VaultX</h3>
+          <p>A password-management application concept designed for secure and convenient credential organization.</p>
+          <a class="project-link" href="https://passwordbase.netlify.app/" target="_blank" rel="noopener">View Project →</a>
+        </article>
+
+        <article class="card project">
+          <h3>VOIDNEX</h3>
+          <p>A queue and time-management solution concept designed to reduce waiting time and improve the user experience.</p>
+          <a class="project-link" href="#contact">Learn More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="section-subtitle">Academic background.</p>
+      <div class="card timeline">
+        <div class="timeline-item">
+          <h3>Bachelor of Engineering / Technology — Computer Science Engineering</h3>
+          <p>Currently in 2nd Year</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Let's Connect</h2>
+      <p class="section-subtitle">Feel free to connect with me online.</p>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Portfolio</h3>
+          <div class="contact-list">
+            <a href="https://omkar0018.netlify.app/" target="_blank" rel="noopener">omkar0018.netlify.app</a>
+            <a href="https://linkedin.com/in/omkar-raut-28b823399" target="_blank" rel="noopener">LinkedIn Profile</a>
+            <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Open to Opportunities</h3>
+          <p>
+            Interested in student programs, internships, collaborations and
+            opportunities to build practical software projects.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> Omkar Raut. All rights reserved.
+  </div>
+</footer>
+
+<script>
+  function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("open");
+  }
+  function closeMenu(){
+    document.getElementById("navLinks").classList.remove("open");
+  }
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
